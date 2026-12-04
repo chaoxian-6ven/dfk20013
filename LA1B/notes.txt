@@ -1,0 +1,21 @@
+LA1B NOTES — My development environment
+Name / class: DIT67F
+
+1. Software and its purpose
+VS Code                 : Code editor for writing and editing HTML, CSS, JS, and PHP files
+Live Server (extension) : Local dev server extension with live reload for static front-end pages
+Browser + DevTools      : Renders web pages and inspects DOM, styles, console logs, and network requests
+XAMPP (Apache)          : Local web server that processes server-side scripts such as PHP
+Bootstrap Icons         : Icon library providing ready-to-use UI icons for web pages
+
+2. Live Server vs Apache (XAMPP)
+Live Server address     : http://127.0.0.1:5500/index.html
+Apache address          : http://localhost/dfk20013/LA1B/
+masa.php on Apache      : http://localhost/dfk20013/LA1B/masa.php 
+masa.php on Live Server : http://127.0.0.1:5500/dfk20013/LA1B/masa.php 
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : broken / unstyled (lost layout, colors, and component styling)
+Local css/bootstrap.min.css, my page looked   : styled properly as intended (layout and appearance restored)
+One good point of a CDN                       : Faster loading via edge caching/browser cache and less load on your own server
+One good point of a local copy                : Still works offline or when an external CDN is blocked or unavailable
