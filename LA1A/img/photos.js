@@ -1,24 +1,7 @@
-﻿const PHOTO_LIST = [
-    "photos/0S_HnwSZFw6Nl1RUi25mRsnHNepDRiyEMJfxozUt71_UjCgfw9Tw2vasj2ZXdgtFLF4MAcjUDFa7n-chIhcPsl2sr_2Qx8TqzprEI8gP9eeX9Yn-QcBQoxD-ea7fIKeJKg7m7DAnAiafjaqkioogvFDLmrRWEo5Eveidip5O2Q-PB4DZ31KgEgFTuKyQHqNK.jpg",
-    "photos/111123.jpg",
-    "photos/1213132.jpg",
-    "photos/131323.jpg",
-    "photos/151515.jpg",
-    "photos/151533.webp",
-    "photos/15515.jpg",
-    "photos/222223.jpg",
-    "photos/4141341.jpg",
-    "photos/45.jpg",
-    "photos/5151515133.jpg",
-    "photos/555.jpg",
-    "photos/55661.jpg",
-    "photos/5613.jpg",
-    "photos/6161616.jpg",
-    "photos/616316.jpg",
-    "photos/616616.jpg",
-    "photos/Cp0O2VioA4n0B2qphFvv6KT9hQ5hTtc0K80HGwU5wfPR1KzYLNPO8QwVmdfUnqcpmOAZTVvUu-La8tRuLZHpwGzr8u4bjqwq4xxXmf0Mc-z1MiuM6-tMKOucEJx--bQKkfplSlztvnM8IOVvLvttIivhf5CqaWID2EWbRN33ct8.jpg",
-    "photos/images.jpg",
-    "photos/ipoh-perak-malaysia-jan-30-260nw-2592007103.webp",
-    "photos/Ssry5j66eCka6RWxzDBKY767LMjmCfXJ40p5YEsc_9Gca20uVbEAkT9j8Sp9SwZEq-IYPFVUGjm1O6321Xzmf3o8t8u1ie-RA7rf0dHpl_qyod7p1BYVCNli8ziQ6D-2wArvdYCBx_JDal8OudyrxwMcVdCBlMSrshgY79XS8JpayUhBlPdNq9VuNvHLnbsr.jpg",
-    "photos/thumb-1920-753485.jpg"
+// CONFIG: tambah atau buang nama fail gambar latar di dalam senarai ini.
+const PHOTO_LIST = [
+  'galeri/hero-jtmk.jpg',
+  'galeri/makmal-rangkaian.jpg',
+  'galeri/makmal-perisian.jpg',
+  'galeri/latihan-industri.jpg'
 ];
