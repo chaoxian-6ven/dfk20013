@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3ef">
+  <meta name="description" content="Pengenalan kepada Jabatan Teknologi Maklumat dan Komunikasi, Politeknik Balik Pulau.">
+  <title>Info JTMK — Pengenalan</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202b35;
+      --muted: #64717b;
+      --accent: #8c2938;
+      --accent-dark: #68202d;
+      --paper: #fffefa;
+      --line: #e6e1da;
+      --soft: #f6f3ef;
+      --shadow: 0 20px 55px rgb(48 40 35 / 9%);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 36px 20px;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 8% 0%, rgb(140 41 56 / 8%), transparent 32rem),
+        var(--soft);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .page { width: min(100%, 900px); margin: 0 auto; }
+
+    .site-header, main, footer {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 18px 26px;
+      border-radius: 20px 20px 0 0;
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; }
+
+    .brand-mark {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 13px;
+      color: white;
+      background: var(--accent);
+      font-size: 1.1rem;
+      font-weight: 800;
+      letter-spacing: .04em;
+    }
+
+    .brand-name { margin: 0; font-size: .95rem; font-weight: 750; }
+    .brand-subtitle { margin: 1px 0 0; color: var(--muted); font-size: .78rem; }
+
+    .header-link {
+      color: var(--accent-dark);
+      font-size: .9rem;
+      font-weight: 700;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    main { padding: clamp(24px, 6vw, 54px); border-top: 0; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before { width: 22px; height: 2px; background: currentColor; content: ""; }
+
+    h1, h2, p { margin-top: 0; }
+
+    h1 {
+      max-width: 15ch;
+      margin-bottom: 12px;
+      font-size: clamp(2.25rem, 6vw, 4rem);
+      letter-spacing: -.055em;
+      line-height: 1.04;
+    }
+
+    .intro { max-width: 62ch; margin-bottom: 32px; color: var(--muted); font-size: 1.05rem; }
+
+    figure { margin: 0; }
+
+    .hero-image {
+      display: block;
+      width: 100%;
+      max-height: 410px;
+      object-fit: cover;
+      border-radius: 17px;
+      background: #e8e1dc;
+    }
+
+    .image-caption { margin: 10px 2px 34px; color: var(--muted); font-size: .82rem; }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    h2 { margin-bottom: 0; font-size: clamp(1.3rem, 3vw, 1.75rem); letter-spacing: -.025em; }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .feature-grid li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 68px;
+      padding: 15px 17px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: #fff;
+      font-weight: 650;
+    }
+
+    .feature-icon {
+      display: grid;
+      flex: 0 0 34px;
+      width: 34px;
+      height: 34px;
+      place-items: center;
+      border-radius: 10px;
+      color: var(--accent-dark);
+      background: #f8ecec;
+      font-size: .78rem;
+      font-weight: 800;
+    }
+
+    .visit-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 30px;
+      padding: 20px;
+      border-radius: 15px;
+      background: #f8f5f1;
+    }
+
+    .visit-card p { margin: 3px 0 0; color: var(--muted); font-size: .9rem; }
+
+    .button {
+      display: inline-flex;
+      min-height: 44px;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 17px;
+      border: 0;
+      border-radius: 999px;
+      color: white;
+      background: var(--accent);
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 750;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color .18s ease, transform .18s ease;
+    }
+
+    .button:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .button:focus-visible, a:focus-visible { outline: 3px solid #d6949e; outline-offset: 3px; }
+
+    .clock-panel {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 5px 12px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .clock-panel time { color: var(--ink); font-variant-numeric: tabular-nums; font-weight: 700; }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 17px 26px;
+      border-top: 0;
+      border-radius: 0 0 20px 20px;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    footer p { margin: 0; }
+
+    @media (max-width: 620px) {
+      body { padding: 16px 12px; }
+      .site-header { padding: 15px 18px; }
+      .header-link { font-size: .82rem; }
+      main { padding: 28px 20px; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .visit-card { align-items: flex-start; flex-direction: column; }
+      footer { flex-direction: column; padding: 16px 20px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page" id="atas">
+    <header class="site-header">
+      <div class="brand" aria-label="Politeknik Balik Pulau">
+        <span class="brand-mark" aria-hidden="true">PB</span>
+        <div>
+          <p class="brand-name">Politeknik Balik Pulau</p>
+          <p class="brand-subtitle">Jabatan Teknologi Maklumat &amp; Komunikasi</p>
+        </div>
+      </div>
+      <a class="header-link" href="#pengenalan">Pengenalan <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <main id="pengenalan">
+      <p class="eyebrow">Kenali jabatan</p>
+      <h1>Info JTMK</h1>
+      <p class="intro">Laman maklumat Jabatan Teknologi Maklumat &amp; Komunikasi (JTMK), Politeknik Balik Pulau. Terokai ruang pembelajaran, aktiviti dan peluang yang tersedia untuk warga jabatan.</p>
+
+      <figure>
+        <img class="hero-image" src="galeri/hero-jtmk.jpg" alt="Suasana Jabatan Teknologi Maklumat dan Komunikasi PBU" width="1200" height="675">
+        <figcaption class="image-caption">Ruang dan aktiviti pembelajaran di JTMK.</figcaption>
+      </figure>
+
+      <section aria-labelledby="kemudahan-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Fasiliti &amp; aktiviti</p>
+            <h2 id="kemudahan-title">Apa yang ada di JTMK</h2>
+          </div>
+        </div>
+        <ul class="feature-grid">
+          <li><span class="feature-icon" aria-hidden="true">01</span>Makmal rangkaian</li>
+          <li><span class="feature-icon" aria-hidden="true">02</span>Makmal perisian</li>
+          <li><span class="feature-icon" aria-hidden="true">03</span>Bengkel dan pertandingan</li>
+          <li><span class="feature-icon" aria-hidden="true">04</span>Latihan industri</li>
+        </ul>
+      </section>
+
+      <section class="visit-card" aria-label="Maklumat masa kini">
+        <div>
+          <h2>Selamat datang</h2>
+          <p id="mesej" role="status" aria-live="polite">Masa semasa dikemas kini secara automatik.</p>
+        </div>
+        <button class="button" id="btnTarikh" type="button">Kemas kini masa</button>
+      </section>
+      <div class="clock-panel" aria-label="Tarikh dan masa semasa">
+        <span>Tarikh:</span> <time id="tarikh"></time>
+        <span aria-hidden="true">·</span>
+        <span>Masa:</span> <time id="masa"></time>
+      </div>
+
+      <p style="margin: 28px 0 0"><a class="button" href="https://azilah-coder.github.io/jtmk/" target="_blank" rel="noopener noreferrer">Lihat laman contoh <span aria-hidden="true">↗</span></a></p>
+    </main>
+
+    <footer>
+      <p>JTMK · Politeknik Balik Pulau</p>
+      <p><a href="#atas">Kembali ke atas ↑</a></p>
+    </footer>
+  </div>
+
+  <script>
+    const dateOutput = document.getElementById('tarikh');
+    const timeOutput = document.getElementById('masa');
+    const message = document.getElementById('mesej');
+    const refreshButton = document.getElementById('btnTarikh');
+
+    function updateClock(announce = false) {
+      const now = new Date();
+      dateOutput.dateTime = now.toISOString();
+      dateOutput.textContent = now.toLocaleDateString('ms-MY', { dateStyle: 'full' });
+      timeOutput.dateTime = now.toISOString();
+      timeOutput.textContent = now.toLocaleTimeString('ms-MY', { hour: '2-digit', minute: '2-digit' });
+      if (announce) message.textContent = `Masa dikemas kini pada ${timeOutput.textContent}.`;
+    }
+
+    refreshButton.addEventListener('click', () => updateClock(true));
+    updateClock();
+    window.setInterval(() => updateClock(), 60_000);
+  </script>
+</body>
+</html>
